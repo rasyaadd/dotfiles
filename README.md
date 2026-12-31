@@ -7,6 +7,12 @@ Arch Linux dotfiles — ThinkPad X230
 - Font: Google Sans (UI), Monaco (terminal/bar)
 - Apps: foot, mako, Thunar, rofi/wmenu, swayimg, mpv, Geany
 
+## Screenshots
+
+![Desktop](screenshots/desktop-1.png)
+![Launcher](screenshots/desktop-2.png)
+![Thunar](screenshots/desktop-3.png)
+
 ## Packages
 ```
 apple_cursor
