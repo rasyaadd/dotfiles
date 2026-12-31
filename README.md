@@ -5,7 +5,7 @@ Arch Linux dotfiles — ThinkPad X230
 - WM: labwc + Waybar
 - Theme: Materia-light-compact, Papirus icons
 - Font: Google Sans (UI), Monaco (terminal/bar)
-- Apps: foot, mako, Thunar, rofi/wmenu, swayimg, mpv, Geany
+- Apps: Google Chrome, Spotify, ytm-rs, foot, Thunar, rofi, wmenu, swayimg, mpv, Geany, WordCraft, PdfCraft, Ladybird, Aeri, waypaper, xarchiver, htop
 
 ## Screenshots
 
@@ -25,7 +25,6 @@ brightnessctl
 broadcom-bt-firmware-git
 efibootmgr
 fastfetch
-firefox
 foot
 geany
 git
