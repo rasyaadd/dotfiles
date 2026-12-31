@@ -1,0 +1,13 @@
+xfce4 exo
+xfce4 thunar
+xfce4 xfconf
+gnome gvfs
+gnome gvfs-mtp
+qt6 qt6-base
+qt6 qt6-positioning
+qt6 qt6-translations
+vulkan-devel spirv-tools
+vulkan-devel vulkan-icd-loader
+nerd-fonts ttf-nerd-fonts-symbols
+xorg-apps xorg-xprop
+xorg xorg-xprop

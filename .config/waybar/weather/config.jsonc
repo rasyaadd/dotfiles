@@ -1,0 +1,30 @@
+
+{
+    "layer": "bottom",
+    "position": "bottom",
+    "exclusive": false,
+
+    "height": 220,
+
+    "margin-top": 0,
+    "margin-bottom": 20,
+    "margin-left": 35,
+    "margin-right": 20,
+
+    "spacing": 0,
+
+    "modules-right": [
+        "custom/desktop"
+    ],
+
+    "custom/desktop": {
+        "exec": "~/.config/waybar/weather/desktop.sh",
+        "return-type": "json",
+        "format": "{}",
+        "escape": false,
+        "interval": 60,
+        "tooltip": false,
+        "restart-interval": 10,
+        "justify": "right"
+    }
+}

@@ -1,0 +1,16 @@
+[Default Applications]
+text/html=google-chrome.desktop
+x-scheme-handler/http=google-chrome.desktop
+x-scheme-handler/https=google-chrome.desktop
+x-scheme-handler/about=google-chrome.desktop
+x-scheme-handler/unknown=google-chrome.desktop
+image/jpeg=swayimg.desktop
+image/png=swayimg.desktop
+
+[Added Associations]
+application/xml=geany.desktop;
+application/octet-stream=geany.desktop;
+text/x-shellscript=geany.desktop;
+image/jpeg=swayimg.desktop;
+image/png=swayimg.desktop;
+application/pdf=com.google.Chrome.desktop;

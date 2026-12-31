@@ -1,0 +1,17 @@
+#!/bin/sh
+case "$1" in
+  up)   wpctl set-volume -l 1.7 @DEFAULT_AUDIO_SINK@ 5%+ ;;
+  down) wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%- ;;
+  mute) wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle ;;
+esac
+
+vol=$(wpctl get-volume @DEFAULT_AUDIO_SINK@)
+pct=$(echo "$vol" | awk '{printf "%d", $2 * 100}')
+
+if echo "$vol" | grep -q MUTED; then
+  notify-send -a "volume" -h string:x-canonical-private-synchronous:volume "Volume: Muted"
+elif [ "$pct" -gt 100 ]; then
+  notify-send -a "volume" -h string:x-canonical-private-synchronous:volume -h int:value:100 -u critical "Volume: ${pct}%"
+else
+  notify-send -a "volume" -h string:x-canonical-private-synchronous:volume -h int:value:"$pct" "Volume: ${pct}%"
+fi

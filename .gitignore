@@ -1,0 +1,10 @@
+*.log
+*cache*
+*.sqlite
+*.db
+*-shm
+*-wal
+cookies*
+*token*
+*secret*
+*password*

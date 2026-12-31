@@ -1,0 +1,118 @@
+<labwc_config>
+  <theme>
+    <name>gruvbox-material-light-blocks</name>
+    <cornerRadius>0</cornerRadius>
+    <font name="Google Sans" size="10" />
+    <icon>Papirus-Light</icon>
+    <dropShadows>yes</dropShadows>
+    <dropShadowsOnTiled>yes</dropShadowsOnTiled>
+    <titlebar>
+      <layout>close:iconify</layout>
+    </titlebar>
+  </theme>
+  <desktops number="2" popupTime="500">
+    <names>
+      <name>d-1</name>
+      <name>d-2</name>
+    </names>
+  </desktops>
+  <keyboard>
+    <!-- Pindah ke workspace -->
+    <keybind key="W-1">
+      <action name="GoToDesktop" to="1" />
+    </keybind>
+    <keybind key="W-2">
+      <action name="GoToDesktop" to="2" />
+    </keybind>
+    <!-- Geser window aktif ke workspace -->
+    <keybind key="W-S-1">
+      <action name="SendToDesktop" to="d-1" />
+    </keybind>
+    <keybind key="W-S-2">
+      <action name="SendToDesktop" to="d-2" />
+    </keybind>
+    <keybind key="W-h">
+      <action name="ToggleShowDesktop" />
+    </keybind>
+    <default />
+    <keybind key="XF86AudioRaiseVolume">
+      <action name="Execute" command="~/.config/mako/vol-notify up" />
+    </keybind>
+    <keybind key="XF86AudioLowerVolume">
+      <action name="Execute" command="~/.config/mako/vol-notify down" />
+    </keybind>
+    <keybind key="XF86AudioMute">
+      <action name="Execute" command="~/.config/mako/vol-notify mute" />
+    </keybind>
+    <keybind key="XF86MonBrightnessUp">
+      <action name="Execute" command="~/.config/mako/bri-notify up" />
+    </keybind>
+    <keybind key="XF86MonBrightnessDown">
+      <action name="Execute" command="~/.config/mako/bri-notify down" />
+    </keybind>
+    <keybind key="Print">
+      <action name="Execute">
+        <command>sh -c "grim - | wl-copy"</command>
+      </action>
+    </keybind>
+    <keybind key="W-Return">
+      <action name="Execute" command="foot" />
+    </keybind>
+    <keybind key="W-d">
+      <action name="Execute">
+        <command>wmenu-run -f "Monaco 10" -N F0F0F0 -n 212121 -M E8E8E8 -m 212121 -S 1967D2 -s FFFFFF -p "Run"</command>
+      </action>
+    </keybind>
+    <keybind key="W-e">
+      <action name="Execute" command="thunar" />
+    </keybind>
+    <keybind key="W-S-q">
+      <action name="Close" />
+    </keybind>
+    <keybind key="W-Up">
+      <action name="ToggleMaximize" />
+    </keybind>
+    <keybind key="W-S-r">
+      <action name="Reconfigure" />
+    </keybind>
+    <keybind key="W-F4">
+      <action name="None" />
+    </keybind>
+    <keybind key="W-w">
+      <action name="Execute">
+        <command>waypaper --random</command>
+      </action>
+    </keybind>
+    <keybind key="W-S-s">
+      <action name="Execute">
+        <command>sh -c "grim -g \"$(slurp)\" - | wl-copy -t image/png"</command>
+      </action>
+    </keybind>
+  </keyboard>
+  <mouse>
+    <default />
+    <context name="Root">
+      <mousebind button="Right" action="Press">
+        <action name="ShowMenu">
+          <menu>root-menu</menu>
+        </action>
+      </mousebind>
+    </context>
+  </mouse>
+  <libinput>
+    <device>
+      <naturalScroll>yes</naturalScroll>
+      <pointerSpeed>0.5</pointerSpeed>
+      <disableWhileTyping>no</disableWhileTyping>
+    </device>
+  </libinput>
+  <core>
+    <decoration>server</decoration>
+    <gap>6</gap>
+  </core>
+  <windowSwitcher>
+    <osd show="yes" style="thumbnail" output="all" thumbnailLabelFormat="%T" />
+  </windowSwitcher>
+  <windowRules>
+  </windowRules>
+</labwc_config>

@@ -1,0 +1,6 @@
+# Subtle paper-like shadows
+window.active.shadow.size: 6
+window.inactive.shadow.size: 6
+
+window.active.shadow.color: #00000020
+window.inactive.shadow.color: #00000012

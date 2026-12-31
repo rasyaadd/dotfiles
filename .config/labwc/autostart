@@ -1,0 +1,20 @@
+# Notification Daemon
+mako &
+
+# Auth sudo file manager
+/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
+
+# Set Wallpaper
+waypaper --random >/dev/null 2>&1 &
+
+# Main Waybar
+waybar &
+
+# Desktop Weather + Clock Widget
+waybar \
+    -c ~/.config/waybar/weather/config.jsonc \
+    -s ~/.config/waybar/weather/style.css &
+
+# Bluetooth & Wifi applet
+nm-applet &
+blueman-applet &

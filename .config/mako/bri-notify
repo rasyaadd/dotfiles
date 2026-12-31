@@ -1,0 +1,11 @@
+#!/bin/sh
+case "$1" in
+  up)   brightnessctl -q set 5%+ ;;
+  down) brightnessctl -q set 5%- ;;
+esac
+
+cur=$(brightnessctl g)
+max=$(brightnessctl m)
+pct=$(( cur * 100 / max ))
+
+notify-send -a "brightness" -h string:x-canonical-private-synchronous:brightness -h int:value:"$pct" "Brightness: ${pct}%"

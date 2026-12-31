@@ -1,0 +1,27 @@
+configuration {
+    modi:                   "drun,run";
+    show-icons:             true;
+
+    display-drun:           "Apps";
+    display-run:            "Run";
+    drun-display-format:    "{name}";
+
+    font:                   "Monaco 13";
+    icon-theme:             "Papirus";
+    terminal:               "foot";
+
+    click-to-exit:          true;
+    hover-select:           true;
+    disable-history:        false;
+
+    me-select-entry:        "";
+    me-accept-entry:        "MousePrimary";
+    me-accept-custom:       "Control+MousePrimary";
+
+    ml-row-left:            "MousePrimary";
+    ml-row-right:           "MouseSecondary";
+    ml-row-up:              "ScrollUp";
+    ml-row-down:            "ScrollDown";
+}
+
+@theme "~/.config/rofi/grid-materia-light.rasi"

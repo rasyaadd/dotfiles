@@ -1,0 +1,64 @@
+
+/* ======================================
+   Nana-4 Materia Compact Light
+   Vertical Desktop Widget
+   ThinkPad X230 - 1366x768
+   ====================================== */
+
+* {
+    font-family: "Google Sans";
+    font-size: 14px;
+    font-weight: 500;
+
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#custom-desktop {
+    background: transparent;
+    color: #FFFFFF;
+
+    font-family: "Google Sans";
+    font-size: 14px;
+    font-weight: 500;
+
+    min-width: 220px;
+
+    padding: 8px 4px;
+    margin: 0;
+
+    border: none;
+    border-radius: 0;
+
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+#custom-desktop.error {
+    color: #FFB4AB;
+}
+
+#custom-desktop:hover {
+    opacity: 0.9;
+}
+
+tooltip {
+    background: #F5F5F7;
+    color: #353535;
+
+    border: 1px solid #DEDFE4;
+    border-radius: 10px;
+
+    padding: 8px;
+}
+
+tooltip label {
+    font-family: "Google Sans";
+    font-size: 12px;
+    font-weight: 500;
+    color: #353535;
+}

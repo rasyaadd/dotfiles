@@ -1,0 +1,13 @@
+apple_cursor
+broadcom-bt-firmware-git
+google-chrome
+ladybird-bin
+pdfcraft-bin
+python-imageio-ffmpeg
+python-screeninfo
+ttf-google-sans
+ttf-monaco
+waypaper
+wordcraft-bin
+yay-bin
+ytm-rs-bin

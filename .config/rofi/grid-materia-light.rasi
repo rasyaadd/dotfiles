@@ -1,0 +1,147 @@
+* {
+    bg:         #F0F0F0;
+    bg-alt:     #E8E8E8;
+    bg-surface: #FFFFFF;
+    bg-sel:     #1967D2;
+
+    fg:         #212121;
+    fg-muted:   #757575;
+    fg-on-sel:  #FFFFFF;
+
+    /* Lebih tipis & halus, mendekati shadow labwc */
+    shadow-edge:  #00000018;
+    shadow-outer: #00000008;
+
+    background-color: transparent;
+    text-color: @fg;
+
+    margin: 0px;
+    padding: 0px;
+    spacing: 0px;
+}
+
+window {
+    location: center;
+    width: 606px;
+    height: 656px;
+
+    background-color: @shadow-outer;
+    border: 0px;
+    border-radius: 0px;
+    padding: 2px;
+}
+
+mainbox {
+    width: 600px;
+    height: 650px;
+    padding: 12px;
+    spacing: 10px;
+
+    background-color: @bg;
+    border: 1px;
+    border-color: @shadow-edge;
+    children: [ inputbar, listview, mode-switcher ];
+}
+
+inputbar {
+    background-color: @bg-surface;
+    border: 0px;
+    border-radius: 0px;
+    padding: 8px 10px;
+    spacing: 8px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @fg;
+    font: "Google Sans Medium 12";
+}
+
+entry {
+    text-color: @fg;
+    placeholder: "Search...";
+    placeholder-color: @fg-muted;
+    font: "Google Sans 12";
+}
+
+listview {
+    columns: 4;
+    lines: 6;
+    cycle: true;
+    dynamic: false;
+    scrollbar: false;
+    layout: vertical;
+    flow: horizontal;
+    spacing: 4px;
+    fixed-height: true;
+}
+
+scrollbar {
+    width: 3px;
+    handle-width: 3px;
+    handle-color: @bg-sel;
+    background-color: transparent;
+    border: 0px;
+    padding: 0px;
+}
+
+element {
+    orientation: vertical;
+    padding: 7px 4px;
+    spacing: 4px;
+    border: 0px;
+    border-radius: 0px;
+    cursor: pointer;
+}
+
+element normal.normal,
+element normal.active,
+element normal.urgent,
+element alternate.normal,
+element alternate.active,
+element alternate.urgent {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @bg-sel;
+    border: 0px;
+    border-radius: 0px;
+    text-color: @fg-on-sel;
+}
+
+element-icon {
+    size: 46px;
+    horizontal-align: 0.5;
+    cursor: inherit;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    font: "Google Sans 10";
+    background-color: transparent;
+    text-color: inherit;
+    cursor: inherit;
+}
+
+mode-switcher {
+    spacing: 4px;
+}
+
+button {
+    padding: 5px 10px;
+    background-color: @bg-alt;
+    text-color: @fg-muted;
+    border: 0px;
+    border-radius: 0px;
+    cursor: pointer;
+}
+
+button selected {
+    background-color: @bg-sel;
+    text-color: @fg-on-sel;
+}

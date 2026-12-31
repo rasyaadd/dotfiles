@@ -1,0 +1,91 @@
+{
+    "layer": "top",
+    "position": "bottom",
+    "height": 20,
+    "spacing": 0,
+    "exclusive": true,
+
+    "modules-left": [
+        "custom/appdrawer",
+        "ext/workspaces",
+        "wlr/taskbar"
+    ],
+
+	"modules-right": [
+		"pulseaudio",
+		"custom/mpris",
+		"battery",
+		"tray",
+		"clock"
+	],
+
+    "custom/appdrawer": {
+        "format": "APPS",
+        "tooltip": false,
+        "on-click": "rofi -show drun"
+    },
+
+    "ext/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "d-1": "1",
+            "d-2": "2"
+        },
+        "sort-by-id": true,
+        "on-click": "activate"
+    },
+
+    "wlr/taskbar": {
+        "format": "{app_id}",
+        "icon-size": 0,
+        "tooltip": true,
+        "on-click": "minimize-raise",
+        "on-click-middle": "close"
+    },
+
+    "custom/mpris": {
+        "exec": "python3 ~/.config/waybar/mpris.py",
+        "return-type": "json",
+        "interval": 1,
+        "format": "{}",
+        "tooltip": true,
+        "on-click": "playerctl play-pause 2>/dev/null",
+        "on-click-middle": "playerctl previous 2>/dev/null",
+        "on-click-right": "playerctl next 2>/dev/null"
+    },
+
+    "pulseaudio": {
+        "format": "VOL {volume}%",
+        "format-muted": "MUTED",
+        "scroll-step": 5,
+        "max-volume": 170,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-click-right": "pavucontrol"
+    },
+
+    "battery": {
+        "interval": 15,
+        "states": {
+            "warning": 25,
+            "critical": 10
+        },
+        "format": "BAT {capacity}%",
+        "format-charging": "CHG {capacity}%",
+        "on-scroll-up": "brightnessctl -d intel_backlight set +5%",
+        "on-scroll-down": "brightnessctl -d intel_backlight set 5%-"
+    },
+
+	"clock": {
+		"format": "{:%H:%M}",
+		"on-click": "wtype -M logo -k h -m logo",
+		"tooltip": true,
+		"tooltip-format": "{:%A, %d %B %Y}",
+		"interval": 60
+	},
+
+    "tray": {
+        "icon-size": 13,
+        "spacing": 4,
+        "show-passive-items": true
+    }
+}
