@@ -75,7 +75,6 @@ fftw
 file
 filesystem
 findutils
-firefox
 flac
 flex
 fmt
@@ -379,7 +378,6 @@ libxrender
 libxshmfence
 libxslt
 libxss
-libxt
 libxtst
 libxv
 libxxf86vm
@@ -400,7 +398,6 @@ lv2
 lz4
 lzo
 m4
-mailcap
 make
 mako
 materia-gtk-theme
@@ -538,7 +535,6 @@ thunar
 tinysparql
 tpm2-tss
 tslib
-ttf-dejavu
 ttf-google-sans
 ttf-liberation
 ttf-monaco

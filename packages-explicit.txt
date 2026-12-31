@@ -8,7 +8,6 @@ brightnessctl
 broadcom-bt-firmware-git
 efibootmgr
 fastfetch
-firefox
 foot
 geany
 git
@@ -50,7 +49,6 @@ slurp
 swaybg
 swayimg
 thunar
-ttf-dejavu
 ttf-google-sans
 ttf-monaco
 ttf-nerd-fonts-symbols
